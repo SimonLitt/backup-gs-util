@@ -1,0 +1,6 @@
+src/locale/*
+src/*.bak
+tmp/*
+run/*
+TODO
+RULES
