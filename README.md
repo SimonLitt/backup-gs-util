@@ -25,8 +25,8 @@ This utility provides a robust way to manage backups of specified groups using `
 
 1. Clone the repository or download the script:
 ```bash
-    git clone https://github.com/yourusername/backup-gs-util.git
-    cd backup-gs-util
+    git clone https://github.com/SimonLitt/backup-gs-util.git
+    cd backup-gs-util/src
 ```
 
 2. Make the script executable:
