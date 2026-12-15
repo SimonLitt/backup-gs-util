@@ -1,5 +1,7 @@
 src/locale/*
 src/*.bak
+src/*.mo
+src/messages.po
 tmp/*
 run/*
 TODO

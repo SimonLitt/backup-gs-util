@@ -2,959 +2,995 @@
 # Copyright (C) 2026 Simon Litt
 # This file is distributed under the same license as the backup-gs-util package.
 # Simon Litt <coding@1itt.net>, 2026.
-
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: backup-gs-util 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14T08:59:20+00:00\n"
-"PO-Revision-Date: 2026-12-14 12:00+0000\n"
+"POT-Creation-Date: 2026-12-15T06:40:58+00:00\n"
+"PO-Revision-Date: 2026-12-15 09:50+0300\n"
 "Last-Translator: Simon Litt <coding@1itt.net>\n"
 "Language-Team: French <fr@li.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
 
-#: src/backup-gs-util.sh:163
-msgid "Utilities mountpoint and mount are required for partition mounting."
-msgstr "Les utilitaires mountpoint et mount sont requis pour le montage de partitions."
-
-#: src/backup-gs-util.sh:173
-#, sh-format
-msgid "Mount point does not exist: $part"
-msgstr "Le point de montage n'existe pas : $part"
-
-#: src/backup-gs-util.sh:179
-#, sh-format
-msgid "Partition is already mounted: $part"
-msgstr "La partition est déjà montée : $part"
-
-#: src/backup-gs-util.sh:184
-#, sh-format
-msgid "Partition would have been mounted: $part"
-msgstr "La partition aurait été montée : $part"
-
-#: src/backup-gs-util.sh:190
-#, sh-format
-msgid "Partition successfully mounted: $part"
-msgstr "Partition montée avec succès : $part"
-
-#: src/backup-gs-util.sh:194
-#, sh-format
-msgid "Failed to mount partition (check permissions and /etc/fstab): $part"
-msgstr "Échec du montage de la partition (vérifiez les permissions et /etc/fstab) : $part"
-
-#: src/backup-gs-util.sh:238
-#, sh-format
-msgid "Available: $available KB)"
-msgstr "Disponible : $available Ko)"
-
-#: src/backup-gs-util.sh:525
-#, sh-format
-msgid "Configuration file not found: $cfg"
-msgstr "Fichier de configuration introuvable : $cfg"
-
-#: src/backup-gs-util.sh:527
+#: src/backup-gs-util.sh:2576
 #, sh-format
 msgid ""
-"Another object or broken link is located at the configuration file path: $cfg"
-msgstr "Un autre objet ou un lien cassé se trouve au chemin du fichier de configuration : $cfg"
+"$util receives $param (files are not written, $arg does not trigger),\n"
+"        $arch is not executed (instead writes \"would create archive: <path>\")."
+msgstr ""
+"$util reçoit $param (les fichiers ne sont pas écrits, $arg ne se déclenche pas),\n"
+"        $arch n'est pas exécuté (écrit plutôt « créerait l'archive : <path> »)."
 
-#: src/backup-gs-util.sh:529
-#, sh-format
-msgid "Configuration file is not readable: $cfg"
-msgstr "Le fichier de configuration n'est pas lisible : $cfg"
-
-#: src/backup-gs-util.sh:575 src/backup-gs-util.sh:589
-#, sh-format
-msgid "Invalid section header: $cfg_line"
-msgstr "En-tête de section invalide : $cfg_line"
-
-#: src/backup-gs-util.sh:607
-#, sh-format
-msgid "Unknown section: $cfg_header"
-msgstr "Section inconnue : $cfg_header"
-
-#: src/backup-gs-util.sh:620
-#, sh-format
-msgid "Unrecognized line in section [$cfg_header]: $cfg_line"
-msgstr "Ligne non reconnue dans la section [$cfg_header] : $cfg_line"
-
-#: src/backup-gs-util.sh:670
-#, sh-format
-msgid "Failed to determine script directory: $dir"
-msgstr "Impossible de déterminer le répertoire du script : $dir"
-
-#: src/backup-gs-util.sh:688
-#, sh-format
-msgid "Configuration file not found: $path"
-msgstr "Fichier de configuration introuvable : $path"
-
-#: src/backup-gs-util.sh:831
-#, sh-format
-msgid "Group $display_name: unknown parameter $key"
-msgstr "Groupe $display_name : paramètre inconnu $key"
-
-#: src/backup-gs-util.sh:840
-#, sh-format
-msgid "Group $display_name: empty or incorrect dest (group skipped)"
-msgstr "Groupe $display_name : dest vide ou incorrect (groupe ignoré)"
-
-#: src/backup-gs-util.sh:855
-#, sh-format
-msgid "Group $display_name: incorrect dir_rule=$rule (group skipped)"
-msgstr "Groupe $display_name : dir_rule=$rule incorrect (groupe ignoré)"
-
-#: src/backup-gs-util.sh:869
-#, sh-format
-msgid "Group $display_name: incorrect file_rule=$rule (group skipped)"
-msgstr "Groupe $display_name : file_rule=$rule incorrect (groupe ignoré)"
-
-#: src/backup-gs-util.sh:881
-#, sh-format
-msgid "Group $display_name: incorrect value sparse=$val (group skipped)"
-msgstr "Groupe $display_name : valeur sparse=$val incorrecte (groupe ignoré)"
-
-#: src/backup-gs-util.sh:891
-#, sh-format
-msgid "Group $display_name: incorrect value hard_links=$val (group skipped)"
-msgstr "Groupe $display_name : valeur hard_links=$val incorrecte (groupe ignoré)"
-
-#: src/backup-gs-util.sh:910
-#, sh-format
-msgid "Group $display_name: incorrect path item=$val (ignored)"
-msgstr "Groupe $display_name : élément de chemin incorrect=$val (ignoré)"
-
-#: src/backup-gs-util.sh:918
-#, sh-format
-msgid "Group $display_name: object does not exist item=$val (ignored)"
-msgstr "Groupe $display_name : l'objet n'existe pas item=$val (ignoré)"
-
-#: src/backup-gs-util.sh:929
-#, sh-format
-msgid "Group $display_name: no valid items found (group skipped)"
-msgstr "Groupe $display_name : aucun élément valide trouvé (groupe ignoré)"
-
-#: src/backup-gs-util.sh:957
-#, sh-format
-msgid "Group $display_name: incorrect exclude pattern=$val (ignored)"
-msgstr "Groupe $display_name : motif d'exclusion incorrect=$val (ignoré)"
-
-#: src/backup-gs-util.sh:986
-#, sh-format
-msgid "Unknown GLOBAL section parameter: $par"
-msgstr "Paramètre inconnu de la section GLOBAL : $par"
-
-#: src/backup-gs-util.sh:1000
-#, sh-format
-msgid "Incorrect mount point path (ignored): $part"
-msgstr "Chemin de point de montage incorrect (ignoré) : $part"
-
-#: src/backup-gs-util.sh:1016
-#, sh-format
-msgid "Incorrect global exclusion pattern (ignored): $pattern"
-msgstr "Motif d'exclusion global incorrect (ignoré) : $pattern"
-
-#: src/backup-gs-util.sh:1051
-#, sh-format
-msgid "Config not loaded: $cfg"
-msgstr "Configuration non chargée : $cfg"
-
-#: src/backup-gs-util.sh:1063
-#, sh-format
-msgid ""
-"CONFIG CONTAINS ERRORS (code $exit_code): Some groups may have been lost."
-msgstr "LA CONFIGURATION CONTIENT DES ERREURS (code $exit_code) : certains groupes ont pu être perdus."
-
-#: src/backup-gs-util.sh:1066
-#, sh-format
-msgid "CONFIG IS INVALID (code $exit_code): Failed to load any groups."
-msgstr "LA CONFIGURATION EST INVALIDE (code $exit_code) : aucun groupe n'a pu être chargé."
-
-#: src/backup-gs-util.sh:1151
+#: src/backup-gs-util.sh:1165
 #, sh-format
 msgid "... ($stream_name truncated, $max_lines lines shown)"
 msgstr "... ($stream_name tronqué, $max_lines lignes affichées)"
 
-#: src/backup-gs-util.sh:1220
-#, sh-format
-msgid "Failed to write to file $file: $msg"
-msgstr "Échec de l'écriture dans le fichier $file : $msg"
-
-#: src/backup-gs-util.sh:1317
-#, sh-format
-msgid "Directory synchronized: $source -> $destination"
-msgstr "Répertoire synchronisé : $source -> $destination"
-
-#: src/backup-gs-util.sh:1318
-#, sh-format
-msgid "rsync error (code $rc): $source -> $destination"
-msgstr "Erreur rsync (code $rc) : $source -> $destination"
-
-#: src/backup-gs-util.sh:1319 src/backup-gs-util.sh:1348
-#, sh-format
-msgid "rsync: warning (code $rc): $source -> $destination"
-msgstr "rsync : avertissement (code $rc) : $source -> $destination"
-
-#: src/backup-gs-util.sh:1346
-#, sh-format
-msgid "Directory updated: $source -> $destination"
-msgstr "Répertoire mis à jour : $source -> $destination"
-
-#: src/backup-gs-util.sh:1347
-#, sh-format
-msgid "rsync error during update (code $rc): $source -> $destination"
-msgstr "Erreur rsync lors de la mise à jour (code $rc) : $source -> $destination"
-
-#: src/backup-gs-util.sh:1374
-#, sh-format
-msgid "Another object is located at the target archive path: $path"
-msgstr "Un autre objet se trouve au chemin de l'archive cible : $path"
-
-#: src/backup-gs-util.sh:1399
-#, sh-format
-msgid "Error moving temporary archive: $temp -> $path"
-msgstr "Erreur lors du déplacement de l'archive temporaire : $temp -> $path"
-
-#: src/backup-gs-util.sh:1410
-#, sh-format
-msgid "Archive created/overwritten: $source -> $path"
-msgstr "Archive créée/écrasée : $source -> $path"
-
-#: src/backup-gs-util.sh:1411 src/backup-gs-util.sh:1476
-#, sh-format
-msgid "tar error (code $rc): $source -> $path"
-msgstr "Erreur tar (code $rc) : $source -> $path"
-
-#: src/backup-gs-util.sh:1412
-#, sh-format
-msgid "tar: warning (code $rc), archive updated: $source -> $path"
-msgstr "tar : avertissement (code $rc), archive mise à jour : $source -> $path"
-
-#: src/backup-gs-util.sh:1438
-#, sh-format
-msgid "Target archive or another object already exists: $path"
-msgstr "L'archive cible ou un autre objet existe déjà : $path"
-
-#: src/backup-gs-util.sh:1464
-#, sh-format
-msgid "Error moving temporary archive (possible name conflict): $temp -> $path"
-msgstr "Erreur lors du déplacement de l'archive temporaire (conflit de nom possible) : $temp -> $path"
-
-#: src/backup-gs-util.sh:1475
-#, sh-format
-msgid "Incremental archive created: $source -> $path"
-msgstr "Archive incrémentale créée : $source -> $path"
-
-#: src/backup-gs-util.sh:1477
-#, sh-format
-msgid "tar: warning (code $rc), incremental archive created: $source -> $path"
-msgstr "tar : avertissement (code $rc), archive incrémentale créée : $source -> $path"
-
-#: src/backup-gs-util.sh:1498 src/backup-gs-util.sh:1533
-#, sh-format
-msgid "Another object is located at the target file path: $path"
-msgstr "Un autre objet se trouve au chemin du fichier cible : $path"
-
-#: src/backup-gs-util.sh:1511
-#, sh-format
-msgid "File synchronized: $source -> $path"
-msgstr "Fichier synchronisé : $source -> $path"
-
-#: src/backup-gs-util.sh:1512 src/backup-gs-util.sh:1556
-#, sh-format
-msgid "File synchronization error (code $rc): $source"
-msgstr "Erreur de synchronisation du fichier (code $rc) : $source"
-
-#: src/backup-gs-util.sh:1513 src/backup-gs-util.sh:1557
-#, sh-format
-msgid "rsync: warning (code $rc): $source"
-msgstr "rsync : avertissement (code $rc) : $source"
-
-#: src/backup-gs-util.sh:1555
-#, sh-format
-msgid ""
-"File synchronized (old version saved with suffix $suff on change): $source "
-"-> $path"
-msgstr "Fichier synchronisé (ancienne version sauvegardée avec le suffixe $suff en cas de modification) : $source -> $path"
-
-#: src/backup-gs-util.sh:1588
-#, sh-format
-msgid "Files packed ($cnt items) into archive: $path"
-msgstr "Fichiers regroupés ($cnt éléments) dans l'archive : $path"
-
-#: src/backup-gs-util.sh:1589
-#, sh-format
-msgid "tar error (code $rc): $path"
-msgstr "Erreur tar (code $rc) : $path"
-
-#: src/backup-gs-util.sh:1590
-#, sh-format
-msgid "tar: warning (code $rc): $path"
-msgstr "tar : avertissement (code $rc) : $path"
-
-#: src/backup-gs-util.sh:1618
-#, sh-format
-msgid ""
-"Logical error: directory passed to file-only group $source (destination: "
-"$destination)"
-msgstr "Erreur logique : un répertoire a été passé à un groupe réservé aux fichiers $source (destination : $destination)"
-
-#: src/backup-gs-util.sh:1628
-#, sh-format
-msgid ""
-"Logical error: single file passed to directory-only group $source "
-"(destination: $destination)"
-msgstr "Erreur logique : un fichier unique a été passé à un groupe réservé aux répertoires $source (destination : $destination)"
-
-#: src/backup-gs-util.sh:1700
-#, sh-format
-msgid "Would create archive: $path"
-msgstr "Créerait l'archive : $path"
-
-#: src/backup-gs-util.sh:1728
-msgid "No groups defined in the script configuration."
-msgstr "Aucun groupe défini dans la configuration du script."
-
-#: src/backup-gs-util.sh:1736
-#, sh-format
-msgid "Flag --group not set. All available groups selected: $groups"
-msgstr "Option --group non définie. Tous les groupes disponibles sélectionnés : $groups"
-
-#: src/backup-gs-util.sh:1779
-msgid "None of the specified groups were found. Backup is impossible."
-msgstr "Aucun des groupes spécifiés n'a été trouvé. La sauvegarde est impossible."
-
-#: src/backup-gs-util.sh:1786
-#, sh-format
-msgid "The following groups selected: $groups"
-msgstr "Groupes sélectionnés : $groups"
-
-#: src/backup-gs-util.sh:1800
-#, sh-format
-msgid "Start processing group: $grp"
-msgstr "Début du traitement du groupe : $grp"
-
-#: src/backup-gs-util.sh:1804
-#, sh-format
-msgid "Group $grp: disabled group reached the handler"
-msgstr "Groupe $grp : un groupe désactivé a atteint le gestionnaire"
-
-#: src/backup-gs-util.sh:1832
-#, sh-format
-msgid "Group $grp: Target directory is empty or points to root: $destination"
-msgstr "Groupe $grp : le répertoire cible est vide ou pointe vers la racine : $destination"
-
-#: src/backup-gs-util.sh:1845
-#, sh-format
-msgid "Group $grp: target directory does not exist: $destination"
-msgstr "Groupe $grp : le répertoire cible n'existe pas : $destination"
-
-#: src/backup-gs-util.sh:1853
-#, sh-format
-msgid "Group $grp: no write permission in target directory: $destination"
-msgstr "Groupe $grp : pas de permission d'écriture dans le répertoire cible : $destination"
-
-#: src/backup-gs-util.sh:1866
-#, sh-format
-msgid "Group $grp: unknown rule for directories specified $rule"
-msgstr "Groupe $grp : règle inconnue pour les répertoires spécifiée $rule"
-
-#: src/backup-gs-util.sh:1878
-#, sh-format
-msgid "Group $grp: unknown rule for files specified $rule"
-msgstr "Groupe $grp : règle inconnue pour les fichiers spécifiée $rule"
-
-#: src/backup-gs-util.sh:1888
-#, sh-format
-msgid ""
-"Group $grp: path list for backup is empty - this is a configuration error."
-msgstr "Groupe $grp : la liste des chemins à sauvegarder est vide - c'est une erreur de configuration."
-
-#: src/backup-gs-util.sh:1897
-#, sh-format
-msgid ""
-"Group $grp: insufficient free space in $destination (required >= $required "
-"GB)"
-msgstr "Groupe $grp : espace libre insuffisant dans $destination (requis >= $required Go)"
-
-#: src/backup-gs-util.sh:1914
-#, sh-format
-msgid "Group $grp: empty or root string in grp_items list: $gitem"
-msgstr "Groupe $grp : chaîne vide ou racine dans la liste grp_items : $gitem"
-
-#: src/backup-gs-util.sh:1924
-#, sh-format
-msgid "Group $grp: logical error - path duplication in list: $gitem"
-msgstr "Groupe $grp : erreur logique - duplication de chemin dans la liste : $gitem"
-
-#: src/backup-gs-util.sh:1934
-#, sh-format
-msgid "Group $grp: source path does not exist: $gitem"
-msgstr "Groupe $grp : le chemin source n'existe pas : $gitem"
-
-#: src/backup-gs-util.sh:1943
-#, sh-format
-msgid "Group $grp: no read permission: $gitem"
-msgstr "Groupe $grp : pas de permission de lecture : $gitem"
-
-#: src/backup-gs-util.sh:1960
-#, sh-format
-msgid ""
-"Group $grp: filename collision in file_copy_* - $gitem and $seen both result "
-"in $path"
-msgstr "Groupe $grp : collision de noms de fichiers dans file_copy_* - $gitem et $seen aboutissent tous deux à $path"
-
-#: src/backup-gs-util.sh:1981
-#, sh-format
-msgid ""
-"Group $grp: unsupported file type (not directory and not regular file): "
-"$gitem"
-msgstr "Groupe $grp : type de fichier non pris en charge (ni répertoire ni fichier régulier) : $gitem"
-
-#: src/backup-gs-util.sh:2006
-#, sh-format
-msgid "Group $grp completed successfully"
-msgstr "Groupe $grp terminé avec succès"
-
-#: src/backup-gs-util.sh:2009
-#, sh-format
-msgid "Group $grp completed with warnings"
-msgstr "Groupe $grp terminé avec des avertissements"
-
-#: src/backup-gs-util.sh:2012
-#, sh-format
-msgid "Group $grp completed with errors"
-msgstr "Groupe $grp terminé avec des erreurs"
-
-#: src/backup-gs-util.sh:2030
-#, sh-format
-msgid "Option '$opt' requires a valid argument (received: '$val')"
-msgstr "L'option '$opt' nécessite un argument valide (reçu : '$val')"
-
-#: src/backup-gs-util.sh:2047
-#, sh-format
-msgid "Internal error: premature initialization of selected groups ($list)."
-msgstr "Erreur interne : initialisation prématurée des groupes sélectionnés ($list)."
-
-#: src/backup-gs-util.sh:2056
-#, sh-format
-msgid "Command line syntax error. Use $ashort or $along for help."
-msgstr "Erreur de syntaxe de la ligne de commande. Utilisez $ashort ou $along pour l'aide."
-
-#: src/backup-gs-util.sh:2180
-#, sh-format
-msgid "Command line parameter errors: $joined_errors."
-msgstr "Erreurs de paramètres de ligne de commande : $joined_errors."
-
-#: src/backup-gs-util.sh:2186
-msgid ""
-"Option -t/--check-config is incompatible with -n/--dry-run, --list-groups, --"
-"log-file, and -q/--quiet."
-msgstr "L'option -t/--check-config est incompatible avec -n/--dry-run, --list-groups, --log-file et -q/--quiet."
-
-#: src/backup-gs-util.sh:2189
-msgid ""
-"Option -t/--check-config is meaningless with log level error (all validation "
-"messages will be suppressed)."
-msgstr "L'option -t/--check-config n'a pas de sens avec le niveau de journalisation error (tous les messages de validation seront supprimés)."
-
-#: src/backup-gs-util.sh:2195
-msgid ""
-"Options -q/--quiet and -v/--verbose are mutually exclusive. Use -h or --help "
-"for help."
-msgstr "Les options -q/--quiet et -v/--verbose sont mutuellement exclusives. Utilisez -h ou --help pour l'aide."
-
-#: src/backup-gs-util.sh:2198
-msgid ""
-"Option -q/--quiet is incompatible with log level more detailed than error. "
-"Use -h or --help for help."
-msgstr "L'option -q/--quiet est incompatible avec un niveau de journalisation plus détaillé que error. Utilisez -h ou --help pour l'aide."
-
-#: src/backup-gs-util.sh:2209
-msgid ""
-"Option -n/--dry-run is meaningless with log level error (all action messages "
-"will be suppressed)."
-msgstr "L'option -n/--dry-run n'a pas de sens avec le niveau de journalisation error (tous les messages d'action seront supprimés)."
-
-#: src/backup-gs-util.sh:2213
-msgid ""
-"Log level higher than info is set with active -v/--verbose: some messages "
-"will be suppressed."
-msgstr "Un niveau de journalisation supérieur à info est défini avec -v/--verbose actif : certains messages seront supprimés."
-
-#: src/backup-gs-util.sh:2218
-msgid ""
-"Log level higher than info is set with active -n/--dry-run: informational "
-"messages about actions will be suppressed."
-msgstr "Un niveau de journalisation supérieur à info est défini avec -n/--dry-run actif : les messages d'information sur les actions seront supprimés."
-
-#: src/backup-gs-util.sh:2294
-#, sh-format
-msgid "Bash version 4.4 or higher is required (current: $ver)."
-msgstr "Bash version 4.4 ou supérieure est requis (actuelle : $ver)."
-
-#: src/backup-gs-util.sh:2299 src/backup-gs-util.sh:2338
-#: src/backup-gs-util.sh:2386 src/backup-gs-util.sh:2390
-#, sh-format
-msgid "Required utility not found: $util"
-msgstr "Utilitaire requis introuvable : $util"
-
-#: src/backup-gs-util.sh:2306
-msgid "GNU getopt is required (incompatible version installed)."
-msgstr "GNU getopt est requis (version incompatible installée)."
-
-#: src/backup-gs-util.sh:2330
-#, sh-format
-msgid "Directory for lock file does not exist: $path"
-msgstr "Le répertoire pour le fichier de verrouillage n'existe pas : $path"
-
-#: src/backup-gs-util.sh:2334
-msgid "Failed to create directory for lock file: ${lock_dir@Q}"
-msgstr "Impossible de créer le répertoire pour le fichier de verrouillage : ${lock_dir@Q}"
-
-#: src/backup-gs-util.sh:2347
-msgid "Failed to open lock file: ${LOCK_FILE@Q}"
-msgstr "Impossible d'ouvrir le fichier de verrouillage : ${LOCK_FILE@Q}"
-
-#: src/backup-gs-util.sh:2358
-#, sh-format
-msgid "Script is already running (lock file: $path, PID: $holder_pid)."
-msgstr "Le script est déjà en cours d'exécution (fichier de verrouillage : $path, PID : $holder_pid)."
-
-#: src/backup-gs-util.sh:2371
-#, sh-format
-msgid "Directory for log file does not exist: $path"
-msgstr "Le répertoire pour le fichier de journal n'existe pas : $path"
-
-#: src/backup-gs-util.sh:2375
-#, sh-format
-msgid "No permissions to create or write to log file: $path"
-msgstr "Aucune permission pour créer ou écrire dans le fichier de journal : $path"
-
-#: src/backup-gs-util.sh:2381
-#, sh-format
-msgid "Backup script started ($TIMESTAMP)"
-msgstr "Script de sauvegarde démarré ($TIMESTAMP)"
-
-#: src/backup-gs-util.sh:2439
-#, sh-format
-msgid "Partition would have been unmounted: $part"
-msgstr "La partition aurait été démontée : $part"
-
-#: src/backup-gs-util.sh:2442
-#, sh-format
-msgid "Partition successfully unmounted: $part"
-msgstr "Partition démontée avec succès : $part"
-
-#: src/backup-gs-util.sh:2444
-#, sh-format
-msgid "Failed to unmount partition (device busy): $part"
-msgstr "Échec du démontage de la partition (périphérique occupé) : $part"
-
-#: src/backup-gs-util.sh:2467
-#, sh-format
-msgid ""
-"CRITICAL ERROR (code $EC_FATAL): None of the selected groups were "
-"successfully saved."
-msgstr "ERREUR CRITIQUE (code $EC_FATAL) : aucun des groupes sélectionnés n'a été sauvegardé avec succès."
-
-#: src/backup-gs-util.sh:2474
-#, sh-format
-msgid ""
-"COMPLETED WITH ERRORS (code $EC_ERROR): Successfully saved groups: "
-"$SUCCESS_GROUPS."
-msgstr "TERMINÉ AVEC DES ERREURS (code $EC_ERROR) : groupes sauvegardés avec succès : $SUCCESS_GROUPS."
-
-#: src/backup-gs-util.sh:2479
-#, sh-format
-msgid ""
-"COMPLETED WITH WARNINGS (code $EC_WARNING): successfully saved groups: "
-"$SUCCESS_GROUPS, but there were warnings."
-msgstr "TERMINÉ AVEC DES AVERTISSEMENTS (code $EC_WARNING) : groupes sauvegardés avec succès : $SUCCESS_GROUPS, mais des avertissements sont survenus."
-
-#: src/backup-gs-util.sh:2485
-#, sh-format
-msgid "SUCCESS (code $EC_SUCCESS): Config loaded. Groups: $groups."
-msgstr "SUCCÈS (code $EC_SUCCESS) : configuration chargée. Groupes : $groups."
-
-#: src/backup-gs-util.sh:2487
-#, sh-format
-msgid ""
-"SUCCESS (code $EC_SUCCESS): All selected groups saved ($SUCCESS_GROUPS)."
-msgstr "SUCCÈS (code $EC_SUCCESS) : tous les groupes sélectionnés ont été sauvegardés ($SUCCESS_GROUPS)."
-
-#: src/backup-gs-util.sh:2492
+#: src/backup-gs-util.sh:2827
+msgid "<No Name>"
+msgstr "<Sans nom>"
+
+#: src/backup-gs-util.sh:2521
 #, sh-format
 msgid "ABORTED OR UNEXPECTED ERROR (code $EXIT_CODE)."
 msgstr "INTERROMPU OU ERREUR INATTENDUE (code $EXIT_CODE)."
 
-#: src/backup-gs-util.sh:2521
+#: src/backup-gs-util.sh:2624
+#, sh-format
+msgid "Affects both the script's own messages and $util/$arch output:"
+msgstr "Affecte à la fois les messages du script et la sortie de $util/$arch :"
+
+#: src/backup-gs-util.sh:2781
+msgid ""
+"All selected groups successfully saved without errors.\n"
+"          Or help was displayed."
+msgstr ""
+"Tous les groupes sélectionnés ont été sauvegardés avec succès sans erreurs.\n"
+"          Ou l'aide a été affichée."
+
+#: src/backup-gs-util.sh:2619
+msgid "Allowed values: debug, info, warn, error (default: warn)."
+msgstr "Valeurs autorisées : debug, info, warn, error (par défaut : warn)."
+
+#: src/backup-gs-util.sh:1388
+#, sh-format
+msgid "Another object is located at the target archive path: $path"
+msgstr "Un autre objet se trouve au chemin de l'archive cible : $path"
+
+#: src/backup-gs-util.sh:1512 src/backup-gs-util.sh:1547
+#, sh-format
+msgid "Another object is located at the target file path: $path"
+msgstr "Un autre objet se trouve au chemin du fichier cible : $path"
+
+#: src/backup-gs-util.sh:541
+#, sh-format
+msgid "Another object or broken link is located at the configuration file path: $cfg"
+msgstr "Un autre objet ou un lien cassé se trouve au chemin du fichier de configuration : $cfg"
+
+#: src/backup-gs-util.sh:1424
+#, sh-format
+msgid "Archive created/overwritten: $source -> $path"
+msgstr "Archive créée/écrasée : $source -> $path"
+
+#: src/backup-gs-util.sh:2550
 msgid "Automatic backup script (for cron and manual execution)."
 msgstr "Script de sauvegarde automatique (pour cron et exécution manuelle)."
 
-#: src/backup-gs-util.sh:2522
-msgid "Usage:"
-msgstr "Utilisation :"
+#: src/backup-gs-util.sh:252
+#, sh-format
+msgid "Available: $available KB)"
+msgstr "Disponible : $available Ko)"
 
-#: src/backup-gs-util.sh:2523
-msgid "[OPTIONS]"
-msgstr "[OPTIONS]"
+#: src/backup-gs-util.sh:2809
+msgid "Backup all groups with terminal output"
+msgstr "Sauvegarder tous les groupes avec sortie vers le terminal"
 
-#: src/backup-gs-util.sh:2524
-msgid "Options:"
-msgstr "Options :"
+#: src/backup-gs-util.sh:2410
+#, sh-format
+msgid "Backup script started ($TIMESTAMP)"
+msgstr "Script de sauvegarde démarré ($TIMESTAMP)"
 
-#: src/backup-gs-util.sh:2527
-msgid "name"
-msgstr "nom"
+#: src/backup-gs-util.sh:2812
+msgid ""
+"Backup specific groups in quiet mode with only final\n"
+"    # message on error/warning written to file (convenient for cron)"
+msgstr ""
+"Sauvegarder des groupes spécifiques en mode silencieux avec seulement le message\n"
+"    # final en cas d'erreur/avertissement écrit dans un fichier (pratique pour cron)"
 
-#: src/backup-gs-util.sh:2528
-msgid "Select a backup group by name or numeric index (as shown by $arg). Can be\n        specified multiple times."
-msgstr "Sélectionnez un groupe de sauvegarde par son nom ou son index numérique (tel\n        qu'indiqué par $arg). Peut être spécifié plusieurs fois."
+#: src/backup-gs-util.sh:2323
+#, sh-format
+msgid "Bash version 4.4 or higher is required (current: $ver)."
+msgstr "Bash version 4.4 ou supérieure est requis (actuelle : $ver)."
 
-#: src/backup-gs-util.sh:2529
+#: src/backup-gs-util.sh:2503
+#, sh-format
+msgid "COMPLETED WITH ERRORS (code $EC_ERROR): Successfully saved groups: $SUCCESS_GROUPS."
+msgstr "TERMINÉ AVEC DES ERREURS (code $EC_ERROR) : groupes sauvegardés avec succès : $SUCCESS_GROUPS."
+
+#: src/backup-gs-util.sh:2508
+#, sh-format
+msgid "COMPLETED WITH WARNINGS (code $EC_WARNING): successfully saved groups: $SUCCESS_GROUPS, but there were warnings."
+msgstr "TERMINÉ AVEC DES AVERTISSEMENTS (code $EC_WARNING) : groupes sauvegardés avec succès : $SUCCESS_GROUPS, mais des avertissements sont survenus."
+
+#: src/backup-gs-util.sh:1077
+#, sh-format
+msgid "CONFIG CONTAINS ERRORS (code $exit_code): Some groups may have been lost."
+msgstr "LA CONFIGURATION CONTIENT DES ERREURS (code $exit_code) : certains groupes ont pu être perdus."
+
+#: src/backup-gs-util.sh:1080
+#, sh-format
+msgid "CONFIG IS INVALID (code $exit_code): Failed to load any groups."
+msgstr "LA CONFIGURATION EST INVALIDE (code $exit_code) : aucun groupe n'a pu être chargé."
+
+#: src/backup-gs-util.sh:2496
+#, sh-format
+msgid "CRITICAL ERROR (code $EC_FATAL): None of the selected groups were successfully saved."
+msgstr "ERREUR CRITIQUE (code $EC_FATAL) : aucun des groupes sélectionnés n'a été sauvegardé avec succès."
+
+#: src/backup-gs-util.sh:2763
+#, sh-format
+msgid ""
+"Check configuration file correctness and exit ($ret - no errors,\n"
+"        $code - errors found)."
+msgstr ""
+"Vérifier la validité du fichier de configuration et quitter ($ret - aucune erreur,\n"
+"        $code - erreurs trouvées)."
+
+#: src/backup-gs-util.sh:2196
+#, sh-format
+msgid "Command line parameter errors: $joined_errors."
+msgstr "Erreurs de paramètres de ligne de commande : $joined_errors."
+
+#: src/backup-gs-util.sh:2072
+#, sh-format
+msgid "Command line syntax error. Use $ashort or $along for help."
+msgstr "Erreur de syntaxe de la ligne de commande. Utilisez $ashort ou $along pour l'aide."
+
+#: src/backup-gs-util.sh:2734
+msgid "Completely disable colored output."
+msgstr "Désactiver complètement la sortie colorée."
+
+#: src/backup-gs-util.sh:1065
+#, sh-format
+msgid "Config not loaded: $cfg"
+msgstr "Configuration non chargée : $cfg"
+
+#: src/backup-gs-util.sh:543
+#, sh-format
+msgid "Configuration file is not readable: $cfg"
+msgstr "Le fichier de configuration n'est pas lisible : $cfg"
+
+#: src/backup-gs-util.sh:539
+#, sh-format
+msgid "Configuration file not found: $cfg"
+msgstr "Fichier de configuration introuvable : $cfg"
+
+#: src/backup-gs-util.sh:702
+#, sh-format
+msgid "Configuration file not found: $path"
+msgstr "Fichier de configuration introuvable : $path"
+
+#: src/backup-gs-util.sh:2791
+msgid "Configuration loading/parsing error."
+msgstr "Erreur de chargement/analyse de la configuration."
+
+#: src/backup-gs-util.sh:2793
+msgid ""
+"Critical error (CLI error, no rsync/tar, mount failure,\n"
+"          or 0 successful groups)."
+msgstr ""
+"Erreur critique (erreur CLI, pas de rsync/tar, échec du montage,\n"
+"          ou 0 groupe réussi)."
+
+#: src/backup-gs-util.sh:2742
+msgid "Default:"
+msgstr "Par défaut :"
+
+#: src/backup-gs-util.sh:2561
 msgid "Default: backup all available groups."
 msgstr "Par défaut : sauvegarder tous les groupes disponibles."
 
-#: src/backup-gs-util.sh:2532
+#: src/backup-gs-util.sh:2737
+#, sh-format
+msgid "Default: determined by the value of environment variable $param."
+msgstr "Par défaut : déterminé par la valeur de la variable d'environnement $param."
+
+#: src/backup-gs-util.sh:2702
+#, sh-format
+msgid "Default: output to terminal ($output)."
+msgstr "Par défaut : sortie vers le terminal ($output)."
+
+#: src/backup-gs-util.sh:2359
+#, sh-format
+msgid "Directory for lock file does not exist: $path"
+msgstr "Le répertoire pour le fichier de verrouillage n'existe pas : $path"
+
+#: src/backup-gs-util.sh:2400
+#, sh-format
+msgid "Directory for log file does not exist: $path"
+msgstr "Le répertoire pour le fichier de journal n'existe pas : $path"
+
+#: src/backup-gs-util.sh:1331
+#, sh-format
+msgid "Directory synchronized: $source -> $destination"
+msgstr "Répertoire synchronisé : $source -> $destination"
+
+#: src/backup-gs-util.sh:1360
+#, sh-format
+msgid "Directory updated: $source -> $destination"
+msgstr "Répertoire mis à jour : $source -> $destination"
+
+#: src/backup-gs-util.sh:2564
 msgid "Display list of groups."
 msgstr "Afficher la liste des groupes."
 
-#: src/backup-gs-util.sh:2534 src/backup-gs-util.sh:2552
-#: src/backup-gs-util.sh:2567 src/backup-gs-util.sh:2641
-#: src/backup-gs-util.sh:2656 src/backup-gs-util.sh:2677
-#, sh-format
-msgid "Incompatible with $incomp."
-msgstr "Incompatible avec $incomp."
+#: src/backup-gs-util.sh:2766
+msgid ""
+"Does not acquire lock file and does not check existence of\n"
+"        source paths or mount points."
+msgstr ""
+"N'acquiert pas de fichier de verrouillage et ne vérifie pas l'existence des\n"
+"        chemins sources ou des points de montage."
 
-#: src/backup-gs-util.sh:2538
+#: src/backup-gs-util.sh:2570
 msgid "Dry run: show what would be done without side effects."
 msgstr "Simulation : afficher ce qui serait fait sans effets secondaires."
 
-#: src/backup-gs-util.sh:2544
-#, sh-format
-msgid ""
-"$util receives $param (files are not written, $arg does not trigger),\n"
-"        $arch is not executed (instead writes \"would create archive: "
-"<path>\")."
-msgstr "$util reçoit $param (les fichiers ne sont pas écrits, $arg ne se déclenche pas),\n        $arch n'est pas exécuté (écrit plutôt « créerait l'archive : <path> »)."
-
-#: src/backup-gs-util.sh:2549
-#, sh-format
-msgid ""
-"If $param is not explicitly set and $arg is not specified,\n"
-"        automatically sets level to $level."
-msgstr "Si $param n'est pas explicitement défini et $arg n'est pas spécifié,\n        définit automatiquement le niveau à $level."
-
-#: src/backup-gs-util.sh:2555
+#: src/backup-gs-util.sh:2587
 #, sh-format
 msgid ""
 "Each log line is marked with [$output] prefix, final\n"
 "        message is displayed even on success."
-msgstr "Chaque ligne de journal est marquée du préfixe [$output], le message\n        final est affiché même en cas de succès."
+msgstr ""
+"Chaque ligne de journal est marquée du préfixe [$output], le message\n"
+"        final est affiché même en cas de succès."
 
-#: src/backup-gs-util.sh:2561
+#: src/backup-gs-util.sh:2755
+msgid ""
+"Empty lock file after completion is normal; it does not mean that someone\n"
+"        is working."
+msgstr ""
+"Un fichier de verrouillage vide après la fin est normal ; cela ne signifie pas que quelqu'un\n"
+"        travaille."
+
+#: src/backup-gs-util.sh:1478
+#, sh-format
+msgid "Error moving temporary archive (possible name conflict): $temp -> $path"
+msgstr "Erreur lors du déplacement de l'archive temporaire (conflit de nom possible) : $temp -> $path"
+
+#: src/backup-gs-util.sh:1413
+#, sh-format
+msgid "Error moving temporary archive: $temp -> $path"
+msgstr "Erreur lors du déplacement de l'archive temporaire : $temp -> $path"
+
+#: src/backup-gs-util.sh:2805
+#, sh-format
+msgid "Exclusions do not apply to files explicitly listed in $val."
+msgstr "Les exclusions ne s'appliquent pas aux fichiers explicitement listés dans $val."
+
+#: src/backup-gs-util.sh:2797
+msgid "Exclusions:"
+msgstr "Exclusions :"
+
+#: src/backup-gs-util.sh:2363
+msgid "Failed to create directory for lock file: ${lock_dir@Q}"
+msgstr "Impossible de créer le répertoire pour le fichier de verrouillage : ${lock_dir@Q}"
+
+#: src/backup-gs-util.sh:684 src/backup-gs-util.sh:2252
+#, sh-format
+msgid "Failed to determine script directory: $dir"
+msgstr "Impossible de déterminer le répertoire du script : $dir"
+
+#: src/backup-gs-util.sh:208
+#, sh-format
+msgid "Failed to mount partition (check permissions and /etc/fstab): $part"
+msgstr "Échec du montage de la partition (vérifiez les permissions et /etc/fstab) : $part"
+
+#: src/backup-gs-util.sh:2376
+msgid "Failed to open lock file: ${LOCK_FILE@Q}"
+msgstr "Impossible d'ouvrir le fichier de verrouillage : ${LOCK_FILE@Q}"
+
+#: src/backup-gs-util.sh:2473
+#, sh-format
+msgid "Failed to unmount partition (device busy): $part"
+msgstr "Échec du démontage de la partition (périphérique occupé) : $part"
+
+#: src/backup-gs-util.sh:1234
+#, sh-format
+msgid "Failed to write to file $file: $msg"
+msgstr "Échec de l'écriture dans le fichier $file : $msg"
+
+#: src/backup-gs-util.sh:1526 src/backup-gs-util.sh:1570
+#, sh-format
+msgid "File synchronization error (code $rc): $source"
+msgstr "Erreur de synchronisation du fichier (code $rc) : $source"
+
+#: src/backup-gs-util.sh:1569
+#, sh-format
+msgid "File synchronized (old version saved with suffix $suff on change): $source -> $path"
+msgstr "Fichier synchronisé (ancienne version sauvegardée avec le suffixe $suff en cas de modification) : $source -> $path"
+
+#: src/backup-gs-util.sh:1525
+#, sh-format
+msgid "File synchronized: $source -> $path"
+msgstr "Fichier synchronisé : $source -> $path"
+
+#: src/backup-gs-util.sh:1602
+#, sh-format
+msgid "Files packed ($cnt items) into archive: $path"
+msgstr "Fichiers regroupés ($cnt éléments) dans l'archive : $path"
+
+#: src/backup-gs-util.sh:1750
+#, sh-format
+msgid "Flag --group not set. All available groups selected: $groups"
+msgstr "Option --group non définie. Tous les groupes disponibles sélectionnés : $groups"
+
+#: src/backup-gs-util.sh:2614
+msgid "For correct ACL operation the target filesystem must be ext4/xfs/btrfs."
+msgstr "Pour un fonctionnement correct des ACL, le système de fichiers cible doit être ext4/xfs/btrfs."
+
+#: src/backup-gs-util.sh:2335
+msgid "GNU getopt is required (incompatible version installed)."
+msgstr "GNU getopt est requis (version incompatible installée)."
+
+#: src/backup-gs-util.sh:2801
+#, sh-format
+msgid ""
+"Global $exclude apply to recursive operations (rsync and tar for\n"
+"    directories)."
+msgstr ""
+"Les $exclude globaux s'appliquent aux opérations récursives (rsync et tar pour\n"
+"    les répertoires)."
+
+#: src/backup-gs-util.sh:854
+#, sh-format
+msgid "Group $display_name: empty or incorrect dest (group skipped)"
+msgstr "Groupe $display_name : dest vide ou incorrect (groupe ignoré)"
+
+#: src/backup-gs-util.sh:869
+#, sh-format
+msgid "Group $display_name: incorrect dir_rule=$rule (group skipped)"
+msgstr "Groupe $display_name : dir_rule=$rule incorrect (groupe ignoré)"
+
+#: src/backup-gs-util.sh:971
+#, sh-format
+msgid "Group $display_name: incorrect exclude pattern=$val (ignored)"
+msgstr "Groupe $display_name : motif d'exclusion incorrect=$val (ignoré)"
+
+#: src/backup-gs-util.sh:883
+#, sh-format
+msgid "Group $display_name: incorrect file_rule=$rule (group skipped)"
+msgstr "Groupe $display_name : file_rule=$rule incorrect (groupe ignoré)"
+
+#: src/backup-gs-util.sh:924
+#, sh-format
+msgid "Group $display_name: incorrect path item=$val (ignored)"
+msgstr "Groupe $display_name : élément de chemin incorrect=$val (ignoré)"
+
+#: src/backup-gs-util.sh:905
+#, sh-format
+msgid "Group $display_name: incorrect value hard_links=$val (group skipped)"
+msgstr "Groupe $display_name : valeur hard_links=$val incorrecte (groupe ignoré)"
+
+#: src/backup-gs-util.sh:895
+#, sh-format
+msgid "Group $display_name: incorrect value sparse=$val (group skipped)"
+msgstr "Groupe $display_name : valeur sparse=$val incorrecte (groupe ignoré)"
+
+#: src/backup-gs-util.sh:943
+#, sh-format
+msgid "Group $display_name: no valid items found (group skipped)"
+msgstr "Groupe $display_name : aucun élément valide trouvé (groupe ignoré)"
+
+#: src/backup-gs-util.sh:932
+#, sh-format
+msgid "Group $display_name: object does not exist item=$val (ignored)"
+msgstr "Groupe $display_name : l'objet n'existe pas item=$val (ignoré)"
+
+#: src/backup-gs-util.sh:845
+#, sh-format
+msgid "Group $display_name: unknown parameter $key"
+msgstr "Groupe $display_name : paramètre inconnu $key"
+
+#: src/backup-gs-util.sh:2022
+#, sh-format
+msgid "Group $grp completed successfully"
+msgstr "Groupe $grp terminé avec succès"
+
+#: src/backup-gs-util.sh:2028
+#, sh-format
+msgid "Group $grp completed with errors"
+msgstr "Groupe $grp terminé avec des erreurs"
+
+#: src/backup-gs-util.sh:2025
+#, sh-format
+msgid "Group $grp completed with warnings"
+msgstr "Groupe $grp terminé avec des avertissements"
+
+#: src/backup-gs-util.sh:1848
+#, sh-format
+msgid "Group $grp: Target directory is empty or points to root: $destination"
+msgstr "Groupe $grp : le répertoire cible est vide ou pointe vers la racine : $destination"
+
+#: src/backup-gs-util.sh:1820
+#, sh-format
+msgid "Group $grp: disabled group reached the handler"
+msgstr "Groupe $grp : un groupe désactivé a atteint le gestionnaire"
+
+#: src/backup-gs-util.sh:1930
+#, sh-format
+msgid "Group $grp: empty or root string in grp_items list: $gitem"
+msgstr "Groupe $grp : chaîne vide ou racine dans la liste grp_items : $gitem"
+
+#: src/backup-gs-util.sh:1976
+#, sh-format
+msgid "Group $grp: filename collision in file_copy_* - $gitem and $seen both result in $path"
+msgstr "Groupe $grp : collision de noms de fichiers dans file_copy_* - $gitem et $seen aboutissent tous deux à $path"
+
+#: src/backup-gs-util.sh:1913
+#, sh-format
+msgid "Group $grp: insufficient free space in $destination (required >= $required GB)"
+msgstr "Groupe $grp : espace libre insuffisant dans $destination (requis >= $required Go)"
+
+#: src/backup-gs-util.sh:1940
+#, sh-format
+msgid "Group $grp: logical error - path duplication in list: $gitem"
+msgstr "Groupe $grp : erreur logique - duplication de chemin dans la liste : $gitem"
+
+#: src/backup-gs-util.sh:1959
+#, sh-format
+msgid "Group $grp: no read permission: $gitem"
+msgstr "Groupe $grp : pas de permission de lecture : $gitem"
+
+#: src/backup-gs-util.sh:1869
+#, sh-format
+msgid "Group $grp: no write permission in target directory: $destination"
+msgstr "Groupe $grp : pas de permission d'écriture dans le répertoire cible : $destination"
+
+#: src/backup-gs-util.sh:1904
+#, sh-format
+msgid "Group $grp: path list for backup is empty - this is a configuration error."
+msgstr "Groupe $grp : la liste des chemins à sauvegarder est vide - c'est une erreur de configuration."
+
+#: src/backup-gs-util.sh:1950
+#, sh-format
+msgid "Group $grp: source path does not exist: $gitem"
+msgstr "Groupe $grp : le chemin source n'existe pas : $gitem"
+
+#: src/backup-gs-util.sh:1861
+#, sh-format
+msgid "Group $grp: target directory does not exist: $destination"
+msgstr "Groupe $grp : le répertoire cible n'existe pas : $destination"
+
+#: src/backup-gs-util.sh:1882
+#, sh-format
+msgid "Group $grp: unknown rule for directories specified $rule"
+msgstr "Groupe $grp : règle inconnue pour les répertoires spécifiée $rule"
+
+#: src/backup-gs-util.sh:1894
+#, sh-format
+msgid "Group $grp: unknown rule for files specified $rule"
+msgstr "Groupe $grp : règle inconnue pour les fichiers spécifiée $rule"
+
+#: src/backup-gs-util.sh:1997
+#, sh-format
+msgid "Group $grp: unsupported file type (not directory and not regular file): $gitem"
+msgstr "Groupe $grp : type de fichier non pris en charge (ni répertoire ni fichier régulier) : $gitem"
+
+#: src/backup-gs-util.sh:2581
+#, sh-format
+msgid ""
+"If $param is not explicitly set and $arg is not specified,\n"
+"        automatically sets level to $level."
+msgstr ""
+"Si $param n'est pas explicitement défini et $arg n'est pas spécifié,\n"
+"        définit automatiquement le niveau à $level."
+
+#: src/backup-gs-util.sh:2656
+#, sh-format
+msgid "If $param is not explicitly set, raises logging level to info."
+msgstr "Si $param n'est pas explicitement défini, élève le niveau de journalisation à info."
+
+#: src/backup-gs-util.sh:2706
+#, sh-format
+msgid ""
+"Ignores both $arg and environment variable $param - output\n"
+"        to file is always without ANSI codes."
+msgstr ""
+"Ignore à la fois $arg et la variable d'environnement $param - la sortie\n"
+"        vers le fichier est toujours sans codes ANSI."
+
+#: src/backup-gs-util.sh:2566 src/backup-gs-util.sh:2584
+#: src/backup-gs-util.sh:2599 src/backup-gs-util.sh:2673
+#: src/backup-gs-util.sh:2688 src/backup-gs-util.sh:2709
+#, sh-format
+msgid "Incompatible with $incomp."
+msgstr "Incompatible avec $incomp."
+
+#: src/backup-gs-util.sh:2772
+#, sh-format
+msgid "Incompatible with $p1, $p2, $p3 and $p4."
+msgstr "Incompatible avec $p1, $p2, $p3 et $p4."
+
+#: src/backup-gs-util.sh:1030
+#, sh-format
+msgid "Incorrect global exclusion pattern (ignored): $pattern"
+msgstr "Motif d'exclusion global incorrect (ignoré) : $pattern"
+
+#: src/backup-gs-util.sh:1014
+#, sh-format
+msgid "Incorrect mount point path (ignored): $part"
+msgstr "Chemin de point de montage incorrect (ignoré) : $part"
+
+#: src/backup-gs-util.sh:1489
+#, sh-format
+msgid "Incremental archive created: $source -> $path"
+msgstr "Archive incrémentale créée : $source -> $path"
+
+#: src/backup-gs-util.sh:2063
+#, sh-format
+msgid "Internal error: premature initialization of selected groups ($list)."
+msgstr "Erreur interne : initialisation prématurée des groupes sélectionnés ($list)."
+
+#: src/backup-gs-util.sh:589 src/backup-gs-util.sh:603
+#, sh-format
+msgid "Invalid section header: $cfg_line"
+msgstr "En-tête de section invalide : $cfg_line"
+
+#: src/backup-gs-util.sh:2234
+msgid "Log level higher than info is set with active -n/--dry-run: informational messages about actions will be suppressed."
+msgstr "Un niveau de journalisation supérieur à info est défini avec -n/--dry-run actif : les messages d'information sur les actions seront supprimés."
+
+#: src/backup-gs-util.sh:2229
+msgid "Log level higher than info is set with active -v/--verbose: some messages will be suppressed."
+msgstr "Un niveau de journalisation supérieur à info est défini avec -v/--verbose actif : certains messages seront supprimés."
+
+#: src/backup-gs-util.sh:2716
+msgid "Log rotation:"
+msgstr "Rotation des journaux :"
+
+#: src/backup-gs-util.sh:1632
+#, sh-format
+msgid "Logical error: directory passed to file-only group $source (destination: $destination)"
+msgstr "Erreur logique : un répertoire a été passé à un groupe réservé aux fichiers $source (destination : $destination)"
+
+#: src/backup-gs-util.sh:1642
+#, sh-format
+msgid "Logical error: single file passed to directory-only group $source (destination: $destination)"
+msgstr "Erreur logique : un fichier unique a été passé à un groupe réservé aux répertoires $source (destination : $destination)"
+
+#: src/backup-gs-util.sh:2816
+msgid ""
+"Manual run with verbose terminal output (supports spaces and\n"
+"    # short flags)"
+msgstr ""
+"Exécution manuelle avec sortie terminal verbeuse (prend en charge les espaces et\n"
+"    # les options courtes)"
+
+#: src/backup-gs-util.sh:2618
+msgid "Minimum importance level for message output."
+msgstr "Niveau d'importance minimum pour l'affichage des messages."
+
+#: src/backup-gs-util.sh:187
+#, sh-format
+msgid "Mount point does not exist: $part"
+msgstr "Le point de montage n'existe pas : $part"
+
+#: src/backup-gs-util.sh:2783
+msgid "No errors, but there were warnings (rsync 23/24, tar 1)."
+msgstr "Aucune erreur, mais des avertissements sont survenus (rsync 23/24, tar 1)."
+
+#: src/backup-gs-util.sh:1742
+msgid "No groups defined in the script configuration."
+msgstr "Aucun groupe défini dans la configuration du script."
+
+#: src/backup-gs-util.sh:2404
+#, sh-format
+msgid "No permissions to create or write to log file: $path"
+msgstr "Aucune permission pour créer ou écrire dans le fichier de journal : $path"
+
+#: src/backup-gs-util.sh:1793
+msgid "None of the specified groups were found. Backup is impossible."
+msgstr "Aucun des groupes spécifiés n'a été trouvé. La sauvegarde est impossible."
+
+#: src/backup-gs-util.sh:2046
+#, sh-format
+msgid "Option '$opt' requires a valid argument (received: '$val')"
+msgstr "L'option '$opt' nécessite un argument valide (reçu : '$val')"
+
+#: src/backup-gs-util.sh:2225
+msgid "Option -n/--dry-run is meaningless with log level error (all action messages will be suppressed)."
+msgstr "L'option -n/--dry-run n'a pas de sens avec le niveau de journalisation error (tous les messages d'action seront supprimés)."
+
+#: src/backup-gs-util.sh:2214
+msgid "Option -q/--quiet is incompatible with log level more detailed than error. Use -h or --help for help."
+msgstr "L'option -q/--quiet est incompatible avec un niveau de journalisation plus détaillé que error. Utilisez -h ou --help pour l'aide."
+
+#: src/backup-gs-util.sh:2202
+msgid "Option -t/--check-config is incompatible with -n/--dry-run, --list-groups, --log-file, and -q/--quiet."
+msgstr "L'option -t/--check-config est incompatible avec -n/--dry-run, --list-groups, --log-file et -q/--quiet."
+
+#: src/backup-gs-util.sh:2205
+msgid "Option -t/--check-config is meaningless with log level error (all validation messages will be suppressed)."
+msgstr "L'option -t/--check-config n'a pas de sens avec le niveau de journalisation error (tous les messages de validation seront supprimés)."
+
+#: src/backup-gs-util.sh:2211
+msgid "Options -q/--quiet and -v/--verbose are mutually exclusive. Use -h or --help for help."
+msgstr "Les options -q/--quiet et -v/--verbose sont mutuellement exclusives. Utilisez -h ou --help pour l'aide."
+
+#: src/backup-gs-util.sh:2553
+msgid "Options:"
+msgstr "Options :"
+
+#: src/backup-gs-util.sh:2741
+msgid "Override lock file path (protection against parallel execution)."
+msgstr "Remplacer le chemin du fichier de verrouillage (protection contre l'exécution parallèle)."
+
+#: src/backup-gs-util.sh:193
+#, sh-format
+msgid "Partition is already mounted: $part"
+msgstr "La partition est déjà montée : $part"
+
+#: src/backup-gs-util.sh:204
+#, sh-format
+msgid "Partition successfully mounted: $part"
+msgstr "Partition montée avec succès : $part"
+
+#: src/backup-gs-util.sh:2471
+#, sh-format
+msgid "Partition successfully unmounted: $part"
+msgstr "Partition démontée avec succès : $part"
+
+#: src/backup-gs-util.sh:198
+#, sh-format
+msgid "Partition would have been mounted: $part"
+msgstr "La partition aurait été montée : $part"
+
+#: src/backup-gs-util.sh:2468
+#, sh-format
+msgid "Partition would have been unmounted: $part"
+msgstr "La partition aurait été démontée : $part"
+
+#: src/backup-gs-util.sh:2679
+#, sh-format
+msgid ""
+"Quiet mode: disable all intermediate logs (only 1\n"
+"        final message is displayed on error or warning, on success\n"
+"        nothing is displayed except in $param mode)."
+msgstr ""
+"Mode silencieux : désactive tous les journaux intermédiaires (seul 1\n"
+"        message final est affiché en cas d'erreur ou d'avertissement, en cas de succès\n"
+"        rien n'est affiché sauf en mode $param)."
+
+#: src/backup-gs-util.sh:2328 src/backup-gs-util.sh:2367
+#: src/backup-gs-util.sh:2415 src/backup-gs-util.sh:2419
+#, sh-format
+msgid "Required utility not found: $util"
+msgstr "Utilitaire requis introuvable : $util"
+
+#: src/backup-gs-util.sh:2779
+msgid "Return codes:"
+msgstr "Codes de retour :"
+
+#: src/backup-gs-util.sh:2516
+#, sh-format
+msgid "SUCCESS (code $EC_SUCCESS): All selected groups saved ($SUCCESS_GROUPS)."
+msgstr "SUCCÈS (code $EC_SUCCESS) : tous les groupes sélectionnés ont été sauvegardés ($SUCCESS_GROUPS)."
+
+#: src/backup-gs-util.sh:2514
+#, sh-format
+msgid "SUCCESS (code $EC_SUCCESS): Config loaded. Groups: $groups."
+msgstr "SUCCÈS (code $EC_SUCCESS) : configuration chargée. Groupes : $groups."
+
+#: src/backup-gs-util.sh:2604
+msgid ""
+"Save POSIX ACL and extended attributes (xattr) during copying\n"
+"        and archiving. Default: on."
+msgstr ""
+"Enregistrer les ACL POSIX et les attributs étendus (xattr) lors de la copie\n"
+"        et de l'archivage. Par défaut : activé."
+
+#: src/backup-gs-util.sh:2387
+#, sh-format
+msgid "Script is already running (lock file: $path, PID: $holder_pid)."
+msgstr "Le script est déjà en cours d'exécution (fichier de verrouillage : $path, PID : $holder_pid)."
+
+#: src/backup-gs-util.sh:2559
+#, sh-format
+msgid ""
+"Select a backup group by name or numeric index (as shown by $arg). Can\n"
+"        be specified multiple times."
+msgstr ""
+"Sélectionnez un groupe de sauvegarde par son nom ou son index numérique (tel\n"
+"        qu'indiqué par $arg). Peut être spécifié plusieurs fois."
+
+#: src/backup-gs-util.sh:2776
+msgid "Show this help and exit."
+msgstr "Afficher cette aide et quitter."
+
+#: src/backup-gs-util.sh:2789
+msgid ""
+"Some operations finished with errors, but at least 1 group was saved\n"
+"          without errors."
+msgstr ""
+"Certaines opérations se sont terminées avec des erreurs, mais au moins 1 groupe a été sauvegardé\n"
+"          sans erreurs."
+
+#: src/backup-gs-util.sh:1816
+#, sh-format
+msgid "Start processing group: $grp"
+msgstr "Début du traitement du groupe : $grp"
+
+#: src/backup-gs-util.sh:1452
+#, sh-format
+msgid "Target archive or another object already exists: $path"
+msgstr "L'archive cible ou un autre objet existe déjà : $path"
+
+#: src/backup-gs-util.sh:1800
+#, sh-format
+msgid "The following groups selected: $groups"
+msgstr "Groupes sélectionnés : $groups"
+
+#: src/backup-gs-util.sh:2609
+#, sh-format
+msgid ""
+"The off value only makes sense if the target filesystem does not support\n"
+"        ACL/xattr (FAT, exFAT, some NFS mounts) - otherwise $util\n"
+"        will fail with an error, and $arch will silently lose attributes.)"
+msgstr ""
+"La valeur off n'a de sens que si le système de fichiers cible ne prend pas en charge\n"
+"        ACL/xattr (FAT, exFAT, certains montages NFS) - sinon $util\n"
+"        échouera avec une erreur, et $arch perdra silencieusement les attributs.)"
+
+#: src/backup-gs-util.sh:1000
+#, sh-format
+msgid "Unknown GLOBAL section parameter: $par"
+msgstr "Paramètre inconnu de la section GLOBAL : $par"
+
+#: src/backup-gs-util.sh:621
+#, sh-format
+msgid "Unknown section: $cfg_header"
+msgstr "Section inconnue : $cfg_header"
+
+#: src/backup-gs-util.sh:634
+#, sh-format
+msgid "Unrecognized line in section [$cfg_header]: $cfg_line"
+msgstr "Ligne non reconnue dans la section [$cfg_header] : $cfg_line"
+
+#: src/backup-gs-util.sh:2808
+msgid "Usage examples:"
+msgstr "Exemples d'utilisation :"
+
+#: src/backup-gs-util.sh:2551
+msgid "Usage:"
+msgstr "Utilisation :"
+
+#: src/backup-gs-util.sh:177
+msgid "Utilities mountpoint and mount are required for partition mounting."
+msgstr "Les utilitaires mountpoint et mount sont requis pour le montage de partitions."
+
+#: src/backup-gs-util.sh:2653
+#, sh-format
+msgid ""
+"Verbose output: enables progress/file list output for\n"
+"        $util/$arch ($arg)."
+msgstr ""
+"Sortie verbeuse : active l'affichage de la progression/la liste des fichiers pour\n"
+"        $util/$arch ($arg)."
+
+#: src/backup-gs-util.sh:2643 src/backup-gs-util.sh:2694
+#: src/backup-gs-util.sh:2712 src/backup-gs-util.sh:2750
+msgid "Warning:"
+msgstr "Avertissement :"
+
+#: src/backup-gs-util.sh:2593
 #, sh-format
 msgid ""
 "When running with $param the final message is duplicated to stdout\n"
 "        on success and to stderr on error or warning, and when\n"
 "        used together with $arg duplicates all output to stdout/stderr\n"
 "        at the specified $level."
-msgstr "Lors d'une exécution avec $param, le message final est dupliqué vers stdout\n        en cas de succès et vers stderr en cas d'erreur ou d'avertissement, et lorsqu'il est\n        utilisé avec $arg, duplique toute la sortie vers stdout/stderr\n        au $level spécifié."
+msgstr ""
+"Lors d'une exécution avec $param, le message final est dupliqué vers stdout\n"
+"        en cas de succès et vers stderr en cas d'erreur ou d'avertissement, et lorsqu'il est\n"
+"        utilisé avec $arg, duplique toute la sortie vers stdout/stderr\n"
+"        au $level spécifié."
 
-#: src/backup-gs-util.sh:2572
-msgid ""
-"Save POSIX ACL and extended attributes (xattr) during copying\n"
-"        and archiving. Default: on."
-msgstr "Enregistrer les ACL POSIX et les attributs étendus (xattr) lors de la copie\n        et de l'archivage. Par défaut : activé."
-
-#: src/backup-gs-util.sh:2577
-#, sh-format
-msgid ""
-"The off value only makes sense if the target filesystem does not support\n"
-"        ACL/xattr (FAT, exFAT, some NFS mounts) - otherwise $util\n"
-"        will fail with an error, and $arch will silently lose attributes.)"
-msgstr "La valeur off n'a de sens que si le système de fichiers cible ne prend pas en charge\n        ACL/xattr (FAT, exFAT, certains montages NFS) - sinon $util\n        échouera avec une erreur, et $arch perdra silencieusement les attributs.)"
-
-#: src/backup-gs-util.sh:2582
-msgid "For correct ACL operation the target filesystem must be ext4/xfs/btrfs."
-msgstr "Pour un fonctionnement correct des ACL, le système de fichiers cible doit être ext4/xfs/btrfs."
-
-#: src/backup-gs-util.sh:2585
-msgid "level"
-msgstr "niveau"
-
-#: src/backup-gs-util.sh:2586
-msgid "Minimum importance level for message output."
-msgstr "Niveau d'importance minimum pour l'affichage des messages."
-
-#: src/backup-gs-util.sh:2587
-msgid "Allowed values: debug, info, warn, error (default: warn)."
-msgstr "Valeurs autorisées : debug, info, warn, error (par défaut : warn)."
-
-#: src/backup-gs-util.sh:2592
-#, sh-format
-msgid "Affects both the script's own messages and $util/$arch output:"
-msgstr "Affecte à la fois les messages du script et la sortie de $util/$arch :"
-
-#: src/backup-gs-util.sh:2593
-#, sh-format
-msgid "warn  - shows up to $val lines of stderr from $util/$arch;"
-msgstr "warn  - affiche jusqu'à $val lignes de stderr de $util/$arch ;"
-
-#: src/backup-gs-util.sh:2598
-#, sh-format
-msgid ""
-"info  - shows all stderr from $util/$arch; with $param also\n"
-"                  shows stdout (up to $val lines for $util\n"
-"                  and up to $cnt lines for $arch);"
-msgstr "info  - affiche tout stderr de $util/$arch ; avec $param affiche aussi\n                  stdout (jusqu'à $val lignes pour $util\n                  et jusqu'à $cnt lignes pour $arch) ;"
-
-#: src/backup-gs-util.sh:2605
-#, sh-format
-msgid ""
-"debug - shows all stderr from $util/$arch, and with $param -\n"
-"                  all stdout without truncation."
-msgstr "debug - affiche tout stderr de $util/$arch, et avec $param -\n                  tout stdout sans troncature."
-
-#: src/backup-gs-util.sh:2611 src/backup-gs-util.sh:2662
-#: src/backup-gs-util.sh:2680 src/backup-gs-util.sh:2718
-msgid "Warning:"
-msgstr "Avertissement :"
-
-#: src/backup-gs-util.sh:2612
-#, sh-format
-msgid ""
-"with $level stderr for $util/$arch is not shown\n"
-"        at all; use $arg for debugging."
-msgstr "avec $level, stderr pour $util/$arch n'est pas affiché\n        du tout ; utilisez $arg pour le débogage."
-
-#: src/backup-gs-util.sh:2621
-#, sh-format
-msgid ""
-"Verbose output: enables progress/file list output for\n"
-"        $util/$arch ($arg)."
-msgstr "Sortie verbeuse : active l'affichage de la progression/la liste des fichiers pour\n        $util/$arch ($arg)."
-
-#: src/backup-gs-util.sh:2624
-#, sh-format
-msgid "If $param is not explicitly set, raises logging level to info."
-msgstr "Si $param n'est pas explicitement défini, élève le niveau de journalisation à info."
-
-#: src/backup-gs-util.sh:2631
-#, sh-format
-msgid ""
-"With $param additionally enables $arg for $util\n"
-"        and $params for $arch."
-msgstr "Avec $param, active en plus $arg pour $util\n        et $params pour $arch."
-
-#: src/backup-gs-util.sh:2638
+#: src/backup-gs-util.sh:2670
 #, sh-format
 msgid ""
 "When used together with $param and $arg\n"
 "        duplicates all output to stdout/stderr at the specified $level."
-msgstr "Lorsqu'il est utilisé avec $param et $arg,\n        duplique toute la sortie vers stdout/stderr au $level spécifié."
+msgstr ""
+"Lorsqu'il est utilisé avec $param et $arg,\n"
+"        duplique toute la sortie vers stdout/stderr au $level spécifié."
 
-#: src/backup-gs-util.sh:2647
+#: src/backup-gs-util.sh:2663
 #, sh-format
 msgid ""
-"Quiet mode: disable all intermediate logs (only 1\n"
-"        final message is displayed on error or warning, on success\n"
-"        nothing is displayed except in $param mode)."
-msgstr "Mode silencieux : désactive tous les journaux intermédiaires (seul 1\n        message final est affiché en cas d'erreur ou d'avertissement, en cas de succès\n        rien n'est affiché sauf en mode $param)."
+"With $param additionally enables $arg for $util\n"
+"        and $params for $arch."
+msgstr ""
+"Avec $param, active en plus $arg pour $util\n"
+"        et $params pour $arch."
 
-#: src/backup-gs-util.sh:2652
+#: src/backup-gs-util.sh:2786
+#, sh-format
+msgid ""
+"With $param some groups loaded from config were read with\n"
+"          errors, but at least 1 group was loaded."
+msgstr ""
+"Avec $param, certains groupes chargés depuis la configuration ont été lus avec\n"
+"          des erreurs, mais au moins 1 groupe a été chargé."
+
+#: src/backup-gs-util.sh:2720
+#, sh-format
+msgid ""
+"With $param the script writes to file without rotation. For automatic\n"
+"        rotation configure logrotate, for example $path:"
+msgstr ""
+"Avec $param, le script écrit dans le fichier sans rotation. Pour une\n"
+"        rotation automatique, configurez logrotate, par exemple $path :"
+
+#: src/backup-gs-util.sh:2684
 #, sh-format
 msgid ""
 "Works the same whether outputting to terminal or writing\n"
 "        to $param (in this case terminal is silent, and only one\n"
 "        final message may be written to the file)."
-msgstr "Fonctionne de la même manière que l'on affiche vers le terminal ou que l'on écrive\n        dans $param (dans ce cas, le terminal est silencieux, et seul un\n        message final peut être écrit dans le fichier)."
+msgstr ""
+"Fonctionne de la même manière que l'on affiche vers le terminal ou que l'on écrive\n"
+"        dans $param (dans ce cas, le terminal est silencieux, et seul un\n"
+"        message final peut être écrit dans le fichier)."
 
-#: src/backup-gs-util.sh:2663
+#: src/backup-gs-util.sh:1714
 #, sh-format
-msgid ""
-"sets $param; incompatible with $arg\n"
-"        and with explicit setting of more detailed then $level level "
-"($params)."
-msgstr "définit $param ; incompatible avec $arg\n        et avec le réglage explicite d'un niveau plus détaillé que $level ($params)."
+msgid "Would create archive: $path"
+msgstr "Créerait l'archive : $path"
 
-#: src/backup-gs-util.sh:2667 src/backup-gs-util.sh:2708
-msgid "path"
-msgstr "chemin"
-
-#: src/backup-gs-util.sh:2668
+#: src/backup-gs-util.sh:2700
 msgid "Write logs to specified file instead of terminal."
 msgstr "Écrire les journaux dans le fichier spécifié au lieu du terminal."
 
-#: src/backup-gs-util.sh:2670
-#, sh-format
-msgid "Default: output to terminal ($output)."
-msgstr "Par défaut : sortie vers le terminal ($output)."
+#: src/backup-gs-util.sh:2552
+msgid "[OPTIONS]"
+msgstr "[OPTIONS]"
 
-#: src/backup-gs-util.sh:2674
-#, sh-format
-msgid ""
-"Ignores both $arg and environment variable $param - output\n"
-"        to file is always without ANSI codes."
-msgstr "Ignore à la fois $arg et la variable d'environnement $param - la sortie\n        vers le fichier est toujours sans codes ANSI."
-
-#: src/backup-gs-util.sh:2681
+#: src/backup-gs-util.sh:2637
 #, sh-format
 msgid ""
-"running with $param without\n"
-"        write permissions to the file will exit with code $code."
-msgstr "l'exécution avec $param sans\n        permissions d'écriture sur le fichier se terminera avec le code $code."
+"debug - shows all stderr from $util/$arch, and with $param -\n"
+"                  all stdout without truncation."
+msgstr ""
+"debug - affiche tout stderr de $util/$arch, et avec $param -\n"
+"                  tout stdout sans troncature."
 
-#: src/backup-gs-util.sh:2684
-msgid "Log rotation:"
-msgstr "Rotation des journaux :"
+#: src/backup-gs-util.sh:2557
+msgid "index"
+msgstr "indice"
 
-#: src/backup-gs-util.sh:2688
+#: src/backup-gs-util.sh:2630
 #, sh-format
 msgid ""
-"With $param the script writes to file without rotation. For automatic\n"
-"        rotation configure logrotate, for example $path:"
-msgstr "Avec $param, le script écrit dans le fichier sans rotation. Pour une\n        rotation automatique, configurez logrotate, par exemple $path :"
+"info  - shows all stderr from $util/$arch; with $param also\n"
+"                  shows stdout (up to $val lines for $util\n"
+"                  and up to $cnt lines for $arch);"
+msgstr ""
+"info  - affiche tout stderr de $util/$arch ; avec $param affiche aussi\n"
+"                  stdout (jusqu'à $val lignes pour $util\n"
+"                  et jusqu'à $cnt lignes pour $arch) ;"
 
-#: src/backup-gs-util.sh:2702
-msgid "Completely disable colored output."
-msgstr "Désactiver complètement la sortie colorée."
+#: src/backup-gs-util.sh:2617
+msgid "level"
+msgstr "niveau"
 
-#: src/backup-gs-util.sh:2705
-#, sh-format
-msgid "Default: determined by the value of environment variable $param."
-msgstr "Par défaut : déterminé par la valeur de la variable d'environnement $param."
+#: src/backup-gs-util.sh:2557
+msgid "name"
+msgstr "nom"
 
-#: src/backup-gs-util.sh:2709
-msgid "Override lock file path (protection against parallel execution)."
-msgstr "Remplacer le chemin du fichier de verrouillage (protection contre l'exécution parallèle)."
-
-#: src/backup-gs-util.sh:2710
-msgid "Default:"
-msgstr "Par défaut :"
-
-#: src/backup-gs-util.sh:2714
-#, sh-format
-msgid "root    - $path"
-msgstr "root    - $path"
-
-#: src/backup-gs-util.sh:2717
+#: src/backup-gs-util.sh:2749
 #, sh-format
 msgid "non-root - $path"
 msgstr "non-root - $path"
 
-#: src/backup-gs-util.sh:2719
+#: src/backup-gs-util.sh:2751
 msgid ""
 "parallel runs with DIFFERENT lock file paths\n"
 "        do NOT block each other. Responsibility for consistency lies with\n"
 "        the user."
-msgstr "les exécutions parallèles avec des chemins de fichier de verrouillage DIFFÉRENTS\n        ne se bloquent PAS mutuellement. La responsabilité de la cohérence incombe\n        à l'utilisateur."
+msgstr ""
+"les exécutions parallèles avec des chemins de fichier de verrouillage DIFFÉRENTS\n"
+"        ne se bloquent PAS mutuellement. La responsabilité de la cohérence incombe\n"
+"        à l'utilisateur."
 
-#: src/backup-gs-util.sh:2723
-msgid ""
-"Empty lock file after completion is normal; it does not mean that someone\n"
-"        is working."
-msgstr "Un fichier de verrouillage vide après la fin est normal ; cela ne signifie pas que quelqu'un\n        travaille."
+#: src/backup-gs-util.sh:2699 src/backup-gs-util.sh:2740
+msgid "path"
+msgstr "chemin"
 
-#: src/backup-gs-util.sh:2731
+#: src/backup-gs-util.sh:2746
+#, sh-format
+msgid "root    - $path"
+msgstr "root    - $path"
+
+#: src/backup-gs-util.sh:1332
+#, sh-format
+msgid "rsync error (code $rc): $source -> $destination"
+msgstr "Erreur rsync (code $rc) : $source -> $destination"
+
+#: src/backup-gs-util.sh:1361
+#, sh-format
+msgid "rsync error during update (code $rc): $source -> $destination"
+msgstr "Erreur rsync lors de la mise à jour (code $rc) : $source -> $destination"
+
+#: src/backup-gs-util.sh:1527 src/backup-gs-util.sh:1571
+#, sh-format
+msgid "rsync: warning (code $rc): $source"
+msgstr "rsync : avertissement (code $rc) : $source"
+
+#: src/backup-gs-util.sh:1333 src/backup-gs-util.sh:1362
+#, sh-format
+msgid "rsync: warning (code $rc): $source -> $destination"
+msgstr "rsync : avertissement (code $rc) : $source -> $destination"
+
+#: src/backup-gs-util.sh:2713
 #, sh-format
 msgid ""
-"Check configuration file correctness and exit ($ret - no errors,\n"
-"        $code - errors found)."
-msgstr "Vérifier la validité du fichier de configuration et quitter ($ret - aucune erreur,\n        $code - erreurs trouvées)."
+"running with $param without\n"
+"        write permissions to the file will exit with code $code."
+msgstr ""
+"l'exécution avec $param sans\n"
+"        permissions d'écriture sur le fichier se terminera avec le code $code."
 
-#: src/backup-gs-util.sh:2734
-msgid ""
-"Does not acquire lock file and does not check existence of\n"
-"        source paths or mount points."
-msgstr "N'acquiert pas de fichier de verrouillage et ne vérifie pas l'existence des\n        chemins sources ou des points de montage."
-
-#: src/backup-gs-util.sh:2740
-#, sh-format
-msgid "Incompatible with $p1, $p2, $p3 and $p4."
-msgstr "Incompatible avec $p1, $p2, $p3 et $p4."
-
-#: src/backup-gs-util.sh:2744
-msgid "Show this help and exit."
-msgstr "Afficher cette aide et quitter."
-
-#: src/backup-gs-util.sh:2747
-msgid "Return codes:"
-msgstr "Codes de retour :"
-
-#: src/backup-gs-util.sh:2749
-msgid ""
-"All selected groups successfully saved without errors.\n"
-"          Or help was displayed."
-msgstr "Tous les groupes sélectionnés ont été sauvegardés avec succès sans erreurs.\n          Ou l'aide a été affichée."
-
-#: src/backup-gs-util.sh:2751
-msgid "No errors, but there were warnings (rsync 23/24, tar 1)."
-msgstr "Aucune erreur, mais des avertissements sont survenus (rsync 23/24, tar 1)."
-
-#: src/backup-gs-util.sh:2754
+#: src/backup-gs-util.sh:2695
 #, sh-format
 msgid ""
-"With $param some groups loaded from config were read with\n"
-"          errors, but at least 1 group was loaded."
-msgstr "Avec $param, certains groupes chargés depuis la configuration ont été lus avec\n          des erreurs, mais au moins 1 groupe a été chargé."
+"sets $param; incompatible with $arg\n"
+"        and with explicit setting of more detailed then $level level ($params)."
+msgstr ""
+"définit $param ; incompatible avec $arg\n"
+"        et avec le réglage explicite d'un niveau plus détaillé que $level ($params)."
 
-#: src/backup-gs-util.sh:2757
-msgid ""
-"Some operations finished with errors, but at least 1 group was saved\n"
-"          without errors."
-msgstr "Certaines opérations se sont terminées avec des erreurs, mais au moins 1 groupe a été sauvegardé\n          sans erreurs."
+#: src/backup-gs-util.sh:1603
+#, sh-format
+msgid "tar error (code $rc): $path"
+msgstr "Erreur tar (code $rc) : $path"
 
-#: src/backup-gs-util.sh:2759
-msgid "Configuration loading/parsing error."
-msgstr "Erreur de chargement/analyse de la configuration."
+#: src/backup-gs-util.sh:1425 src/backup-gs-util.sh:1490
+#, sh-format
+msgid "tar error (code $rc): $source -> $path"
+msgstr "Erreur tar (code $rc) : $source -> $path"
 
-#: src/backup-gs-util.sh:2761
-msgid ""
-"Critical error (CLI error, no rsync/tar, mount failure,\n"
-"          or 0 successful groups)."
-msgstr "Erreur critique (erreur CLI, pas de rsync/tar, échec du montage,\n          ou 0 groupe réussi)."
+#: src/backup-gs-util.sh:1426
+#, sh-format
+msgid "tar: warning (code $rc), archive updated: $source -> $path"
+msgstr "tar : avertissement (code $rc), archive mise à jour : $source -> $path"
 
-#: src/backup-gs-util.sh:2765
-msgid "Exclusions:"
-msgstr "Exclusions :"
+#: src/backup-gs-util.sh:1491
+#, sh-format
+msgid "tar: warning (code $rc), incremental archive created: $source -> $path"
+msgstr "tar : avertissement (code $rc), archive incrémentale créée : $source -> $path"
 
-#: src/backup-gs-util.sh:2769
+#: src/backup-gs-util.sh:1604
+#, sh-format
+msgid "tar: warning (code $rc): $path"
+msgstr "tar : avertissement (code $rc) : $path"
+
+#: src/backup-gs-util.sh:2625
+#, sh-format
+msgid "warn  - shows up to $val lines of stderr from $util/$arch;"
+msgstr "warn  - affiche jusqu'à $val lignes de stderr de $util/$arch ;"
+
+#: src/backup-gs-util.sh:2644
 #, sh-format
 msgid ""
-"Global $exclude apply to recursive operations (rsync and tar for\n"
-"    directories)."
-msgstr "Les $exclude globaux s'appliquent aux opérations récursives (rsync et tar pour\n    les répertoires)."
-
-#: src/backup-gs-util.sh:2773
-#, sh-format
-msgid "Exclusions do not apply to files explicitly listed in $val."
-msgstr "Les exclusions ne s'appliquent pas aux fichiers explicitement listés dans $val."
-
-#: src/backup-gs-util.sh:2776
-msgid "Usage examples:"
-msgstr "Exemples d'utilisation :"
-
-#: src/backup-gs-util.sh:2777
-msgid "Backup all groups with terminal output"
-msgstr "Sauvegarder tous les groupes avec sortie vers le terminal"
-
-#: src/backup-gs-util.sh:2780
-msgid ""
-"Backup specific groups in quiet mode with only final\n"
-"    # message on error/warning written to file (convenient for cron)"
-msgstr "Sauvegarder des groupes spécifiques en mode silencieux avec seulement le message\n    # final en cas d'erreur/avertissement écrit dans un fichier (pratique pour cron)"
-
-#: src/backup-gs-util.sh:2784
-msgid ""
-"Manual run with verbose terminal output (supports spaces and\n"
-"    # short flags)"
-msgstr "Exécution manuelle avec sortie terminal verbeuse (prend en charge les espaces et\n    # les options courtes)"
-
-#: src/backup-gs-util.sh:2795
-msgid "<No Name>"
-msgstr "<Sans nom>"
+"with $level stderr for $util/$arch is not shown\n"
+"        at all; use $arg for debugging."
+msgstr ""
+"avec $level, stderr pour $util/$arch n'est pas affiché\n"
+"        du tout ; utilisez $arg pour le débogage."
