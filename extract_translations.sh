@@ -4,7 +4,7 @@
 # Usage: ./extract_translations.sh <script_file> [po_file]
 
 SCRIPT_FILE="${1:-src/backup-gs-util.sh}"
-PO_FILE="${2:-src/messages.po}"
+PO_FILE="${2:-po/backup-gs-util.pot}"
 
 # ==============================================================================
 # Configuration - customize these values
@@ -15,7 +15,7 @@ COPYRIGHT_HOLDER="THE ${PACKAGE_NAME}'S COPYRIGHT HOLDER"
 FIRST_AUTHOR="Simon Litt <coding@1itt.net>"
 LAST_TRANSLATOR="$FIRST_AUTHOR"
 COPYRIGHT_YEAR="2026"
-CURRENT_DATE=$(date -u +"%Y-%m-%dT%H:%M:%S+00:00") # Portable date format
+CURRENT_DATE=$(date -u +"%Y-%m-%dT%H:%M:%S+00:00")
 
 # ==============================================================================
 # Checks
@@ -30,7 +30,7 @@ TEMP_POT=$(mktemp /tmp/messages.XXXXXX.pot)
 TEMP_MERGED=$(mktemp /tmp/messages.XXXXXX.merged)
 
 # ==============================================================================
-# 1. Extract strings WITHOUT the default header
+# Extract strings WITHOUT the default header
 # ==============================================================================
 xgettext --language=Shell \
          --keyword=_ \
@@ -50,7 +50,7 @@ if [ $? -ne 0 ]; then
 fi
 
 # ==============================================================================
-# 2. Header generation function
+# Header generation function (used ONLY on initial creation)
 # ==============================================================================
 create_custom_header() {
     cat << EOF
@@ -77,56 +77,50 @@ EOF
 }
 
 # ==============================================================================
-# 3. Header stripping function (keeps only actual msgid/msgstr blocks)
-# ==============================================================================
-strip_po_header() {
-    awk '
-    BEGIN { in_header = 1 }
-    in_header && /^#/ { next }
-    in_header && /^msgid ""$/ { next }
-    in_header && /^msgstr ""$/ { next }
-    in_header && /^"/ { next }
-    in_header && /^$/ { in_header = 0; next }
-    { print }
-    ' "$1"
-}
-
-# ==============================================================================
-# 4. Process PO file
+# Process PO file
 # ==============================================================================
 if [ -f "$PO_FILE" ]; then
     echo "Updating existing PO file: $PO_FILE"
 
-    # Create backup of existing PO file
+    # Backup existing PO file
     cp "$PO_FILE" "${PO_FILE}.bak"
 
     # Merge existing translations with newly extracted strings
     msgmerge --no-wrap --sort-output -o "$TEMP_MERGED" "$PO_FILE" "$TEMP_POT"
 
-    if [ $? -eq 0 ]; then
-        # Replace the old header with our custom header
-        create_custom_header > "$PO_FILE"
-        strip_po_header "$TEMP_MERGED" >> "$PO_FILE"
-
-        rm -f "$TEMP_MERGED"
-        echo "✓ PO file successfully updated"
-        echo "  Backup saved: ${PO_FILE}.bak"
-    else
+    if [ $? -ne 0 ]; then
         echo "✗ Error merging PO file"
         mv "${PO_FILE}.bak" "$PO_FILE"
         rm -f "$TEMP_POT" "$TEMP_MERGED"
         exit 1
     fi
+
+    # Refresh only the POT-Creation-Date field in the header.
+    # Every other header field and every comment from the existing PO
+    # is left intact (msgmerge preserved them in $TEMP_MERGED).
+    awk -v date="$CURRENT_DATE" '
+        /^"POT-Creation-Date: / {
+            print "\"POT-Creation-Date: " date "\\n\""
+            next
+        }
+        { print }
+    ' "$TEMP_MERGED" > "$PO_FILE"
+
+    rm -f "$TEMP_MERGED"
+    echo "✓ PO file successfully updated (header and comments preserved)"
+    echo "  Backup saved: ${PO_FILE}.bak"
 else
     echo "Creating new PO file: $PO_FILE"
-    # Combine custom header with the extracted messages (which have no header)
+
+    # Custom header is used ONLY when creating a brand-new PO file.
     create_custom_header > "$PO_FILE"
     cat "$TEMP_POT" >> "$PO_FILE"
+
     echo "✓ New PO file created"
 fi
 
 # ==============================================================================
-# 5. Cleanup and Statistics
+# Cleanup and Statistics
 # ==============================================================================
 rm -f "$TEMP_POT"
 

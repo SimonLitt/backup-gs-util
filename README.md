@@ -8,7 +8,7 @@ This utility provides a robust way to manage backups of specified groups using `
 
 - **Group-based backups**: Configure and backup specific groups of files/directories.
 - **Dry-run mode**: Simulate backups without making any changes.
-- **Logging**: Flexible logging levels (`debug`, `info`, `warn`, `error`) with support for file output and log rotation.
+- **Logging**: Flexible logging levels (`debug`, `info`, `warn`, `error`) with support for file output.
 - **ACL & xattr support**: Preserve POSIX ACLs and extended attributes (requires compatible filesystems like ext4/xfs/btrfs).
 - **Concurrency protection**: Uses lock files to prevent parallel execution issues.
 - **Configuration validation**: Check config file correctness before running backups.
